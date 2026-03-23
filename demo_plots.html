@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Parkinson Detection Results Visualization (Demo)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body { font-family: Arial; margin: 40px; }
+.chart-container { width: 100%; max-width: 800px; margin: 40px auto; }
+h1 { text-align: center; color: #333; }
+</style>
+</head>
+<body>
+<h1>Parkinson Audio Analysis: 5s, 10s, 15s Results Demo</h1>
+
+<div class="chart-container">
+<h2>Numerical ML Accuracy Comparison</h2>
+<canvas id="numericalChart"></canvas>
+</div>
+
+<div class="chart-container">
+<h2>CNN Validation Accuracy</h2>
+<canvas id="cnnChart"></canvas>
+</div>
+
+<script>
+const numericalCtx = document.getElementById('numericalChart').getContext('2d');
+new Chart(numericalCtx, {
+  type: 'bar',
+  data: {
+    labels: ['KNN', 'SVM', 'DT', 'NB'],
+    datasets: [{
+      label: '5s',
+      data: [0.95, 0.97, 0.92, 0.94],
+      backgroundColor: 'rgba(54, 162, 235, 0.8)'
+    }, {
+      label: '10s',
+      data: [0.96, 0.98, 0.94, 0.95],
+      backgroundColor: 'rgba(255, 206, 86, 0.8)'
+    }, {
+      label: '15s',
+      data: [0.97, 0.99, 0.95, 0.96],
+      backgroundColor: 'rgba(75, 192, 192, 0.8)'
+    }]
+  },
+  options: {
+    responsive: true,
+    scales: { y: { beginAtZero: true, max: 1 } }
+  }
+});
+
+const cnnCtx = document.getElementById('cnnChart').getContext('2d');
+new Chart(cnnCtx, {
+  type: 'bar',
+  data: {
+    labels: ['Mel_VGG16', 'Spec_ResNet', 'MFCC_MobileNet', 'STFT_VGG19'],
+    datasets: [{ 
+      label: 'Val Accuracy',
+      data: [0.92, 0.89, 0.91, 0.93],
+      backgroundColor: 'rgba(153, 102, 255, 0.8)'
+    }]
+  },
+  options: {
+    responsive: true,
+    scales: { y: { beginAtZero: true, max: 1 } }
+  }
+});
+</script>
+
+<p><strong>Real plots:</strong> Run <code>python "parkinson_audio_full copy.py" --full</code> to generate actual PNG plots from your data in <code>results_visualizations/</code>.</p>
+</body>
+</html>

@@ -1,0 +1,37 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local env files
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Project artifacts and large files
+*.h5
+*.keras
+*.npz
+*.zip
+*.wav
+
+# Large project folders (rebuild/regenerate when needed)
+26_29_09_2017_KCL/
+features_complete/
+graphics/
+graphics_5s_only/
+models_complete/
+models_graphical_5s/
+results_plots/
+results_plots_from_csv/

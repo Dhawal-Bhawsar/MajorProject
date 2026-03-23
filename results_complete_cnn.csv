@@ -1,0 +1,21 @@
+Image Type,Model,Val Accuracy,Val Precision,Val Recall,Val F1,Model Path
+mel_spectrogram,VGG16,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\VGG16_mel_spectrogram.h5
+mel_spectrogram,VGG19,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\VGG19_mel_spectrogram.h5
+mel_spectrogram,ResNet50,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\ResNet50_mel_spectrogram.h5
+mel_spectrogram,MobileNet,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\MobileNet_mel_spectrogram.h5
+mel_spectrogram,MobileNetV2,0.7142857313156128,0.6666666865348816,0.6666666865348816,0.6666666815348816,c:\Users\Lenovo\Downloads\dataset2\models_complete\MobileNetV2_mel_spectrogram.h5
+spectrogram,VGG16,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\VGG16_spectrogram.h5
+spectrogram,VGG19,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\VGG19_spectrogram.h5
+spectrogram,ResNet50,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\ResNet50_spectrogram.h5
+spectrogram,MobileNet,0.4285714328289032,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\MobileNet_spectrogram.h5
+spectrogram,MobileNetV2,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\MobileNetV2_spectrogram.h5
+mfcc,VGG16,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\VGG16_mfcc.h5
+mfcc,VGG19,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\VGG19_mfcc.h5
+mfcc,ResNet50,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\ResNet50_mfcc.h5
+mfcc,MobileNet,0.5714285969734192,0.5,0.3333333432674408,0.4000000023525573,c:\Users\Lenovo\Downloads\dataset2\models_complete\MobileNet_mfcc.h5
+mfcc,MobileNetV2,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\MobileNetV2_mfcc.h5
+stft,VGG16,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\VGG16_stft.h5
+stft,VGG19,0.5714285969734192,0.5,0.3333333432674408,0.4000000023525573,c:\Users\Lenovo\Downloads\dataset2\models_complete\VGG19_stft.h5
+stft,ResNet50,0.5714285969734192,0.0,0.0,0.0,c:\Users\Lenovo\Downloads\dataset2\models_complete\ResNet50_stft.h5
+stft,MobileNet,0.4285714328289032,0.4000000059604645,0.6666666865348816,0.5000000055570484,c:\Users\Lenovo\Downloads\dataset2\models_complete\MobileNet_stft.h5
+stft,MobileNetV2,0.7142857313156128,0.6666666865348816,0.6666666865348816,0.6666666815348816,c:\Users\Lenovo\Downloads\dataset2\models_complete\MobileNetV2_stft.h5
