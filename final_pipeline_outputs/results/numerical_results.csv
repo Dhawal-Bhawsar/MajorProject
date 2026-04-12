@@ -1,0 +1,181 @@
+duration,model,accuracy,precision,recall,f1,report,confusion_matrix,model_path
+5s,KNN,0.9457326097681302,0.945925522261426,0.9457326097681302,0.9455522466624988,"              precision    recall  f1-score   support
+
+          HC       0.94      0.97      0.95      1190
+          PD       0.95      0.91      0.93       837
+
+    accuracy                           0.95      2027
+   macro avg       0.95      0.94      0.94      2027
+weighted avg       0.95      0.95      0.95      2027
+","[[1152, 38], [72, 765]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\5s\KNN.joblib
+5s,SVM,0.908732116428219,0.9126749950647136,0.908732116428219,0.9074412106508271,"              precision    recall  f1-score   support
+
+          HC       0.88      0.97      0.93      1190
+          PD       0.95      0.82      0.88       837
+
+    accuracy                           0.91      2027
+   macro avg       0.92      0.90      0.90      2027
+weighted avg       0.91      0.91      0.91      2027
+","[[1156, 34], [151, 686]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\5s\SVM.joblib
+5s,DT,1.0,1.0,1.0,1.0,"              precision    recall  f1-score   support
+
+          HC       1.00      1.00      1.00      1190
+          PD       1.00      1.00      1.00       837
+
+    accuracy                           1.00      2027
+   macro avg       1.00      1.00      1.00      2027
+weighted avg       1.00      1.00      1.00      2027
+","[[1190, 0], [0, 837]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\5s\DT.joblib
+5s,NB,0.6635421805624075,0.6580689940164265,0.6635421805624075,0.6576477173306313,"              precision    recall  f1-score   support
+
+          HC       0.69      0.77      0.73      1190
+          PD       0.61      0.51      0.56       837
+
+    accuracy                           0.66      2027
+   macro avg       0.65      0.64      0.64      2027
+weighted avg       0.66      0.66      0.66      2027
+","[[918, 272], [410, 427]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\5s\NB.joblib
+10s,KNN,0.9376884422110553,0.9377283035809392,0.9376884422110553,0.9375156708699423,"              precision    recall  f1-score   support
+
+          HC       0.94      0.96      0.95       585
+          PD       0.94      0.91      0.92       410
+
+    accuracy                           0.94       995
+   macro avg       0.94      0.93      0.94       995
+weighted avg       0.94      0.94      0.94       995
+","[[561, 24], [38, 372]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\10s\KNN.joblib
+10s,SVM,0.9125628140703518,0.9165531930122669,0.9125628140703518,0.9113277487940556,"              precision    recall  f1-score   support
+
+          HC       0.89      0.97      0.93       585
+          PD       0.96      0.82      0.89       410
+
+    accuracy                           0.91       995
+   macro avg       0.92      0.90      0.91       995
+weighted avg       0.92      0.91      0.91       995
+","[[570, 15], [72, 338]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\10s\SVM.joblib
+10s,DT,1.0,1.0,1.0,1.0,"              precision    recall  f1-score   support
+
+          HC       1.00      1.00      1.00       585
+          PD       1.00      1.00      1.00       410
+
+    accuracy                           1.00       995
+   macro avg       1.00      1.00      1.00       995
+weighted avg       1.00      1.00      1.00       995
+","[[585, 0], [0, 410]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\10s\DT.joblib
+10s,NB,0.6914572864321608,0.6872712587045445,0.6914572864321608,0.6840650388566406,"              precision    recall  f1-score   support
+
+          HC       0.71      0.81      0.76       585
+          PD       0.66      0.52      0.58       410
+
+    accuracy                           0.69       995
+   macro avg       0.68      0.67      0.67       995
+weighted avg       0.69      0.69      0.68       995
+","[[474, 111], [196, 214]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\10s\NB.joblib
+15s,KNN,0.9402756508422665,0.940427723287656,0.9402756508422665,0.940074015534185,"              precision    recall  f1-score   support
+
+          HC       0.94      0.96      0.95       384
+          PD       0.95      0.91      0.93       269
+
+    accuracy                           0.94       653
+   macro avg       0.94      0.94      0.94       653
+weighted avg       0.94      0.94      0.94       653
+","[[370, 14], [25, 244]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\15s\KNN.joblib
+15s,SVM,0.9372128637059725,0.9408403300460314,0.9372128637059725,0.9364547707932518,"              precision    recall  f1-score   support
+
+          HC       0.91      0.99      0.95       384
+          PD       0.98      0.86      0.92       269
+
+    accuracy                           0.94       653
+   macro avg       0.95      0.93      0.93       653
+weighted avg       0.94      0.94      0.94       653
+","[[380, 4], [37, 232]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\15s\SVM.joblib
+15s,DT,1.0,1.0,1.0,1.0,"              precision    recall  f1-score   support
+
+          HC       1.00      1.00      1.00       384
+          PD       1.00      1.00      1.00       269
+
+    accuracy                           1.00       653
+   macro avg       1.00      1.00      1.00       653
+weighted avg       1.00      1.00      1.00       653
+","[[384, 0], [0, 269]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\15s\DT.joblib
+15s,NB,0.6814701378254211,0.676825597960397,0.6814701378254211,0.6762421760791568,"              precision    recall  f1-score   support
+
+          HC       0.71      0.78      0.74       384
+          PD       0.63      0.54      0.58       269
+
+    accuracy                           0.68       653
+   macro avg       0.67      0.66      0.66       653
+weighted avg       0.68      0.68      0.68       653
+","[[301, 83], [125, 144]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\15s\NB.joblib
+30s,KNN,0.9081967213114754,0.9112537735488555,0.9081967213114754,0.907048452258723,"              precision    recall  f1-score   support
+
+          HC       0.89      0.97      0.93       179
+          PD       0.95      0.83      0.88       126
+
+    accuracy                           0.91       305
+   macro avg       0.92      0.90      0.90       305
+weighted avg       0.91      0.91      0.91       305
+","[[173, 6], [22, 104]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\30s\KNN.joblib
+30s,SVM,0.9147540983606557,0.9204771149281825,0.9147540983606557,0.9133348886316663,"              precision    recall  f1-score   support
+
+          HC       0.88      0.98      0.93       179
+          PD       0.97      0.82      0.89       126
+
+    accuracy                           0.91       305
+   macro avg       0.93      0.90      0.91       305
+weighted avg       0.92      0.91      0.91       305
+","[[176, 3], [23, 103]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\30s\SVM.joblib
+30s,DT,1.0,1.0,1.0,1.0,"              precision    recall  f1-score   support
+
+          HC       1.00      1.00      1.00       179
+          PD       1.00      1.00      1.00       126
+
+    accuracy                           1.00       305
+   macro avg       1.00      1.00      1.00       305
+weighted avg       1.00      1.00      1.00       305
+","[[179, 0], [0, 126]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\30s\DT.joblib
+30s,NB,0.7081967213114754,0.7051850609313797,0.7081967213114754,0.7053731052436867,"              precision    recall  f1-score   support
+
+          HC       0.73      0.79      0.76       179
+          PD       0.66      0.60      0.63       126
+
+    accuracy                           0.71       305
+   macro avg       0.70      0.69      0.69       305
+weighted avg       0.71      0.71      0.71       305
+","[[141, 38], [51, 75]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\30s\NB.joblib
+60s,KNN,0.8602941176470589,0.8667412617220802,0.8602941176470589,0.8573807359446335,"              precision    recall  f1-score   support
+
+          HC       0.83      0.95      0.89        79
+          PD       0.91      0.74      0.82        57
+
+    accuracy                           0.86       136
+   macro avg       0.87      0.84      0.85       136
+weighted avg       0.87      0.86      0.86       136
+","[[75, 4], [15, 42]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\60s\KNN.joblib
+60s,SVM,0.9044117647058824,0.9099264705882353,0.9044117647058824,0.902890856941579,"              precision    recall  f1-score   support
+
+          HC       0.88      0.97      0.92        79
+          PD       0.96      0.81      0.88        57
+
+    accuracy                           0.90       136
+   macro avg       0.92      0.89      0.90       136
+weighted avg       0.91      0.90      0.90       136
+","[[77, 2], [11, 46]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\60s\SVM.joblib
+60s,DT,1.0,1.0,1.0,1.0,"              precision    recall  f1-score   support
+
+          HC       1.00      1.00      1.00        79
+          PD       1.00      1.00      1.00        57
+
+    accuracy                           1.00       136
+   macro avg       1.00      1.00      1.00       136
+weighted avg       1.00      1.00      1.00       136
+","[[79, 0], [0, 57]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\60s\DT.joblib
+60s,NB,0.7426470588235294,0.7408036935704514,0.7426470588235294,0.7396879737451479,"              precision    recall  f1-score   support
+
+          HC       0.76      0.82      0.79        79
+          PD       0.72      0.63      0.67        57
+
+    accuracy                           0.74       136
+   macro avg       0.74      0.73      0.73       136
+weighted avg       0.74      0.74      0.74       136
+","[[65, 14], [21, 36]]",c:\Users\Lenovo\Downloads\dataset2\final_pipeline_outputs\ml_models\60s\NB.joblib
